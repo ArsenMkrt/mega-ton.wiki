@@ -1,0 +1,1 @@
+MegaTon is a free and secure Ton Crystal wallet
